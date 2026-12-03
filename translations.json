@@ -1,6 +1,21 @@
 {
   "source_language": "ar",
-  "supported_languages": ["en", "ur", "id", "ms", "fa", "hi", "bn", "tr", "fr", "ha", "ru", "sw", "ps", "ta"],
+  "supported_languages": [
+    "en",
+    "ur",
+    "id",
+    "ms",
+    "fa",
+    "hi",
+    "bn",
+    "tr",
+    "fr",
+    "ha",
+    "ru",
+    "sw",
+    "ps",
+    "ta"
+  ],
   "translations": {
     "en": "Hisnul Muslim — Last updated: 19 November 2026\n\n1. Using the app\nHisnul Muslim lets you read and search adhkar and supplications without creating an account.",
     "ur": "حصن المسلم — آخری تازہ کاری: ۱۹ نومبر ۲۰۲۶\n\n۱۔ ایپ کا استعمال\nاکاؤنٹ بنائے بغیر اذکار اور دعائیں پڑھیں اور تلاش کریں۔",
@@ -13,5 +28,7 @@
     "fr": "Hisn al-Muslim — Dernière mise à jour : 19 novembre 2026\n\n1. Utilisation de l’application\nLisez et recherchez des invocations sans créer de compte.",
     "ha": "Hisnul Muslim — Sabuntawa ta ƙarshe: 19 Nuwamba 2026\n\n1. Amfani da manhaja\nKaranta kuma bincika addu'o'i ba tare da ƙirƙirar asusu ba."
   },
-  "note": "Les textes natifs complets sont fournis dans les fichiers privacy_policy_<lang>.txt du projet pour les dix langues disponibles. Les autres langues sont traduites dynamiquement par la page de politique hébergée."
+  "note": "The translations object contains short language samples only, not complete policy texts. The complete privacy_policy_<lang>.txt files included in the delivered Flutter project contain the ten available native translations. The hosted page dynamically translates the full policy for all fourteen supported languages.",
+  "translation_sample_only": true,
+  "translation_method": "The hosted index.html page performs dynamic translation of the complete Arabic policy using Google Translate based on the device language or the ?lang= parameter."
 }
