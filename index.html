@@ -372,8 +372,9 @@
 (function () {
   const supported = ['en','ur','id','bn','tr','fa','hi','fr','ru','ms','ha','sw','ps','ta'];
   const requested = new URLSearchParams(location.search).get('lang');
-  const lang = supported.includes(requested) ? requested : 'en';
-  document.cookie = 'googtrans=/ar/' + lang + ';path=/;max-age=31536000;SameSite=Lax';
+  const deviceLang = (navigator.language || 'en').split('-')[0];
+  const lang = supported.includes(requested) ? requested : (deviceLang === 'ar' ? 'ar' : (supported.includes(deviceLang) ? deviceLang : 'en'));
+  if (lang !== 'ar') document.cookie = 'googtrans=/ar/' + lang + ';path=/;max-age=31536000;SameSite=Lax';
   window.googleTranslateElementInit = function () {
     new google.translate.TranslateElement({
       pageLanguage: 'ar',
@@ -382,7 +383,7 @@
     }, 'google_translate_element');
     const apply = () => {
       const select = document.querySelector('.goog-te-combo');
-      if (select && select.value !== lang) {
+      if (lang !== 'ar' && select && select.value !== lang) {
         select.value = lang;
         select.dispatchEvent(new Event('change'));
       }
