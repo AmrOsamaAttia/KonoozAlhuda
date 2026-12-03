@@ -366,5 +366,39 @@
     </small>
 </footer>
 
+
+<div id="google_translate_element" style="display:none"></div>
+<script>
+(function () {
+  const supported = ['en','ur','id','bn','tr','fa','hi','fr','ru','ms','ha','sw','ps','ta'];
+  const requested = new URLSearchParams(location.search).get('lang');
+  const lang = supported.includes(requested) ? requested : 'en';
+  document.cookie = 'googtrans=/ar/' + lang + ';path=/;max-age=31536000;SameSite=Lax';
+  window.googleTranslateElementInit = function () {
+    new google.translate.TranslateElement({
+      pageLanguage: 'ar',
+      includedLanguages: supported.join(','),
+      autoDisplay: false
+    }, 'google_translate_element');
+    const apply = () => {
+      const select = document.querySelector('.goog-te-combo');
+      if (select && select.value !== lang) {
+        select.value = lang;
+        select.dispatchEvent(new Event('change'));
+      }
+    };
+    let tries = 0;
+    const timer = setInterval(() => {
+      apply();
+      if (++tries > 20 || document.querySelector('.goog-te-combo')?.value === lang) clearInterval(timer);
+    }, 400);
+  };
+  const script = document.createElement('script');
+  script.src = 'https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit';
+  script.async = true;
+  document.head.appendChild(script);
+})();
+</script>
+
 </body>
 </html>
