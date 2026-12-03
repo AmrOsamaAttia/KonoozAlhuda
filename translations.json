@@ -1,0 +1,17 @@
+{
+  "source_language": "ar",
+  "supported_languages": ["en", "ur", "id", "ms", "fa", "hi", "bn", "tr", "fr", "ha", "ru", "sw", "ps", "ta"],
+  "translations": {
+    "en": "Hisnul Muslim — Last updated: 19 November 2026\n\n1. Using the app\nHisnul Muslim lets you read and search adhkar and supplications without creating an account.",
+    "ur": "حصن المسلم — آخری تازہ کاری: ۱۹ نومبر ۲۰۲۶\n\n۱۔ ایپ کا استعمال\nاکاؤنٹ بنائے بغیر اذکار اور دعائیں پڑھیں اور تلاش کریں۔",
+    "id": "Hisnul Muslim — Terakhir diperbarui: 19 November 2026\n\n1. Penggunaan aplikasi\nBaca dan cari zikir serta doa tanpa membuat akun.",
+    "ms": "Hisnul Muslim — Kemas kini terakhir: 19 November 2026\n\n1. Penggunaan aplikasi\nAnda boleh membaca dan mencari zikir serta doa tanpa membuat akaun.",
+    "fa": "حصن المسلم — آخرین به‌روزرسانی: ۱۹ نوامبر ۲۰۲۶\n\n۱. استفاده از برنامه\nبدون ساخت حساب می‌توانید ذکرها و دعاها را بخوانید و جست‌وجو کنید.",
+    "hi": "हिस्नुल मुस्लिम — अंतिम अपडेट: 19 नवंबर 2026\n\n1. ऐप का उपयोग\nबिना खाता बनाए ज़िक्र और दुआएँ पढ़ें और खोजें।",
+    "bn": "হিসনুল মুসলিম — সর্বশেষ হালনাগাদ: ১৯ নভেম্বর ২০২৬\n\n১. অ্যাপ ব্যবহার\nঅ্যাকাউন্ট ছাড়াই যিকির ও দোয়া পড়ুন এবং খুঁজুন।",
+    "tr": "Hisnül Müslim — Son güncelleme: 19 Kasım 2026\n\n1. Uygulamanın kullanımı\nHesap oluşturmadan zikir ve duaları okuyup arayabilirsiniz.",
+    "fr": "Hisn al-Muslim — Dernière mise à jour : 19 novembre 2026\n\n1. Utilisation de l’application\nLisez et recherchez des invocations sans créer de compte.",
+    "ha": "Hisnul Muslim — Sabuntawa ta ƙarshe: 19 Nuwamba 2026\n\n1. Amfani da manhaja\nKaranta kuma bincika addu'o'i ba tare da ƙirƙirar asusu ba."
+  },
+  "note": "Les textes natifs complets sont fournis dans les fichiers privacy_policy_<lang>.txt du projet pour les dix langues disponibles. Les autres langues sont traduites dynamiquement par la page de politique hébergée."
+}
